@@ -9,5 +9,5 @@ class BooksModel(Model):
   author: Mapped[str]
   year: Mapped[int]
   pages: Mapped[int]
-  is_read: Mapped[bool] = mapped_column(default = 'False')
+  is_read: Mapped[bool] = mapped_column(default = False)
   
